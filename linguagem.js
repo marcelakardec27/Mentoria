@@ -3,8 +3,10 @@ function liguagemDosGatosECachorros() {
         return "au au";
     } else if (animal === gato) {
         return "miau";
+    } else if (animal === "vaca") {
+        return "muu";
     }
     else {
-        return "Informe gato ou cachorro";
+        return "Informe gato, vaca ou cachorro";
     }
 }
