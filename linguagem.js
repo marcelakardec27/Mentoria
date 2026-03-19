@@ -8,5 +8,6 @@ function liguagemDosGatosECachorros() {
     }
     else {
         return "Informe gato, vaca ou cachorro";
+        //versao switch case
     }
 }
